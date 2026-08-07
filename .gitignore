@@ -1,0 +1,4 @@
+known_faces/
+*.csv
+__pycache__/
+.vscode/
